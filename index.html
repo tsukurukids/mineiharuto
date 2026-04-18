@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>みやぎ原保育園 - 沖縄の海と空に包まれて</title>
+    <!-- デザインの設定ファイルを読み込むよ -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts から、きれいで読みやすい文字を借りてくるよ -->
+    <link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&family=M+PLUS+Rounded+1c:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    
+    <!-- ここから新しく追加した一番上の画面だよ -->
+    <section class="top-view">
+        <!-- この中に画像がドーンと表示されるようになるよ -->
+    </section>
+
+
+    <!-- 1. メニュー（ナビゲーション）: 画面の一番上にある、どこに飛ぶか選ぶボタンだよ -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"
+                    stroke-linecap="round" stroke-linejoin="round" class="icon-waves">
+                    <path
+                        d="M2 6c.6.5 1.2 1 2.5 1C5.8 7 7 6 8.5 6c1.3 0 2.5 1 3.8 1 1.3 0 2.5-1 3.8-1 1.3 0 2.5 1 3.8 1 1.3 0 1.9-.5 2.5-1">
+                    </path>
+                    <path
+                        d="M2 12c.6.5 1.2 1 2.5 1C5.8 13 7 12 8.5 12c1.3 0 2.5 1 3.8 1 1.3 0 2.5-1 3.8-1 1.3 0 2.5 1 3.8 1 1.3 0 1.9-.5 2.5-1">
+                    </path>
+                    <path
+                        d="M2 18c.6.5 1.2 1 2.5 1C5.8 19 7 18 8.5 18c1.3 0 2.5 1 3.8 1 1.3 0 2.5-1 3.8-1 1.3 0 2.5 1 3.8 1 1.3 0 1.9-.5 2.5-1">
+                    </path>
+                </svg>
+                <span>みやぎ原保育園</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home">ホーム</a>
+                <a href="#intro">園の紹介</a>
+                <a href="#features">こだわり</a>
+                <a href="#schedule">一日の流れ</a>
+                <a href="#gallery">園の様子</a>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. ヒーローセクション: ページの一番最初の、大きな看板みたいな場所だよ -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge">はいさい！ 令和7年度 園児募集中</span>
+                <h1>太陽と海、<br><span class="highlight">豊かな心</span>が<br>きらめく場所。</h1>
+                <p>みやぎ原保育園は、沖縄の青い空と海に抱かれ、子どもたちがのびのびと自分らしく成長できる温かな居場所です。</p>
+                <a href="#contact" class="btn">お問い合わせ</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&q=80&w=800"
+                    alt="みやぎ原保育園の風景">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 園の紹介: 私たちがどんなことを大切にしているか、お話しする場所だよ -->
+    <section id="intro" class="intro section">
+        <div class="container">
+            <div class="section-header">
+                <h2>園の紹介</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="intro-grid">
+                <div class="intro-text">
+                    <h3>「ちむぐくる」を大切に、一人ひとりの個性を伸ばします</h3>
+                    <div class="message-box">
+                        <p>みやぎ原保育園は、沖縄の豊かな自然と温かな地域社会の中で、子どもたちが健やかに、そしてのびのびと成長できる環境を提供しています。私たちは、沖縄の言葉で『真心』を意味する『ちむぐくる』を保育の核心に据え、子どもたち一人ひとりの心の動きに寄り添い、確かな信頼関係を築くことを大切にしています。
+                        </p>
+                        <p>スタッフ一同、深い愛情を持って日々取り組んでいます。</p>
+                    </div>
+                </div>
+                <div class="intro-image">
+                    <!-- 園のたてもの（外観）の写真を映し出しているよ -->
+                    <img src="gaikan.jpg" alt="みやぎ原保育園のたてもの">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. こだわり: 保育の3つのポイントを紹介するよ -->
+    <section id="features" class="features section">
+        <div class="container">
+            <div class="section-header">
+                <h2>保育のこだわり</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon-box sky">
+                        <!-- 貝殻のアイコン（海） -->
+                        <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2a10 10 0 0 1 10 10c0 5.5-4.5 10-10 10S2 17.5 2 12A10 10 0 0 1 12 2z"></path>
+                            <path d="M12 6a6 6 0 0 1 6 6M12 10a2 2 0 0 1 2 2"></path>
+                        </svg>
+                    </div>
+                    <h3>美ら海と触れ合う体験</h3>
+                    <p>海辺の散歩や砂遊びなど、自然を活かした体験学習で好奇心を養います。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box orange">
+                        <!-- スプーンとフォークのアイコン（給食） -->
+                        <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v4M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7">
+                            </path>
+                            <path d="M18 15v7"></path>
+                        </svg>
+                    </div>
+                    <h3>ぬちぐすい（命の薬）食育</h3>
+                    <p>地元の食材を使い、心と体を元気にするバランスの良い給食を提供します。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box green">
+                        <!-- ヤシの木のアイコン（自然） -->
+                        <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h2c0-1.66 1.57-3 3.5-3S11 6.34 11 8c0 1.55-1.39 2.81-3.23 3l.23 9">
+                            </path>
+                            <path
+                                d="M13 12c0-2.21 1.79-4 4-4s4 1.79 4 4h-2c0-1.1-.9-2-2-2s-2 .9-2 2 .9 2 2 2c.44 0 .83-.14 1.15-.39L22 17">
+                            </path>
+                            <path d="M17 14v6"></path>
+                        </svg>
+                    </div>
+                    <h3>郷土の心、ゆいまーる</h3>
+                    <p>助け合いの精神を大切に、地域行事への参加を通じて豊かな心を育みます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 一日の流れ: 朝から夕方まで、どんなふうに過ごすか見てみよう -->
+    <section id="schedule" class="schedule section grey-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2>一日の流れ</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="time">07:00</div>
+                    <div class="task">
+                        <h4>順次登園</h4>
+                        <p>明るい挨拶で一日をスタート。自由遊びを楽しみます。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">09:30</div>
+                    <div class="task">
+                        <h4>朝の会・設定保育</h4>
+                        <p>みんなで歌を歌ったり、お散歩や製作を楽しみます。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">11:30</div>
+                    <div class="task">
+                        <h4>おいしい給食</h4>
+                        <p>沖縄の恵みたっぷりの給食。みんなで楽しく食べます。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">12:30</div>
+                    <div class="task">
+                        <h4>お昼寝（午睡）</h4>
+                        <p>ゆったりとした音楽の中で休息をとります。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">15:00</div>
+                    <div class="task">
+                        <h4>おやつタイム</h4>
+                        <p>手作りのおやつでエネルギー補給。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">16:30</div>
+                    <div class="task">
+                        <h4>順次降園</h4>
+                        <p>「また明日ね！」と笑顔でお別れ。自由遊びの時間です。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 園の様子: 元気いっぱいな様子を写真で紹介するよ -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <h2>園の様子</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <!-- お友だちが遊んでいる写真を映しているよ -->
+                    <img src="asobi.jpg" alt="お外遊び">
+                    <p class="caption">みんなでお外遊び</p>
+                </div>
+                <div class="gallery-item">
+                    <!-- みんなで並んで撮った写真を映しているよ -->
+                    <img src="ohirune.jpg" alt="みんなで写真">
+                    <p class="caption">集合写真</p>
+                </div>
+                <div class="gallery-item">
+                    <!-- お絵描き（製作）をしている写真を映しているよ -->
+                    <img src="seisaku.jpg" alt="製作">
+                    <p class="caption">創作活動に夢中</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. フッター: 住所などのおしらせだよ -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-logo">
+                <svg viewBox="0 0 24 24" width="32" height="32" stroke="white" stroke-width="2" fill="none">
+                    <path
+                        d="M2 6c.6.5 1.2 1 2.5 1C5.8 7 7 6 8.5 6c1.3 0 2.5 1 3.8 1 1.3 0 2.5-1 3.8-1 1.3 0 2.5 1 3.8 1 1.3 0 1.9-.5 2.5-1">
+                    </path>
+                    <path
+                        d="M2 12c.6.5 1.2 1 2.5 1C5.8 13 7 12 8.5 12c1.3 0 2.5 1 3.8 1 1.3 0 2.5-1 3.8-1 1.3 0 2.5 1 3.8 1 1.3 0 1.9-.5 2.5-1">
+                    </path>
+                    <path
+                        d="M2 18c.6.5 1.2 1 2.5 1C5.8 19 7 18 8.5 18c1.3 0 2.5 1 3.8 1 1.3 0 2.5-1 3.8-1 1.3 0 2.5 1 3.8 1 1.3 0 1.9-.5 2.5-1">
+                    </path>
+                </svg>
+                <h2>みやぎ原保育園</h2>
+            </div>
+            <div class="contact-info">
+                <p>〒900-0001 沖縄県那覇市宮城原1-2-3</p>
+                <p>でんわ: 098-123-4567</p>
+            </div>
+            <p class="copyright">© 2024 みやぎ原保育園. みんなですてきなホームページ！</p>
+        </div>
+    </footer>
+
+    <!-- ボタンを押した時の動きを設定するファイルを読み込むよ -->
+    <script src="script.js"></script>
+</body>
+
+</html>

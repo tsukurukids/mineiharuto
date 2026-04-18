@@ -1,0 +1,361 @@
+/* 1. 全体の設定: 文字の種類や基本の色を決めるよ */
+:root {
+    --primary: #00a8e8;
+    /* 空と海のようなきれいな青色 */
+    --secondary: #2ecc71;
+    /* 自然の葉っぱのような緑色 */
+    --accent: #ff8c00;
+    /* 太陽や元気なオレンジ色 */
+    --background: #f0faff;
+    /* うすい水色の背景 */
+    --white: #ffffff;
+    --text: #333333;
+    --grey: #f9f9f9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'M PLUS Rounded 1c', 'Kosugi Maru', sans-serif;
+}
+
+body {
+    background-color: var(--white);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 2. メニュー（ナビゲーション）のデザイン */
+.navbar {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    height: 80px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* 新しく追加した一番上の画面のデザインだよ */
+.top-view {
+    width: 100%;                  /* 横幅を画面いっぱいに広げるよ */
+    height: 80vh;                 /* 高さを画面の8割くらいにするよ */
+    background-image: url('top_image.png'); /* 画像をそのままの名前で使うよ */
+    background-size: cover;       /* 画像が隙間なく広がるようにするよ */
+    background-position: center;    /* 画像の真ん中が映るようにするよ */
+    margin-top: 80px;              /* メニューの高さ分だけ下にずらすよ */
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    margin-left: 30px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* ヒーローセクション（大きな看板） */
+.hero {
+    padding-top: 140px;
+    padding-bottom: 80px;
+    background: linear-gradient(180deg, var(--background) 0%, #ffffff 100%);
+    overflow: hidden;
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    transform: rotate(-2deg);
+    transition: transform 0.5s;
+}
+
+.hero-image:hover img {
+    transform: rotate(0deg) scale(1.05);
+}
+
+.badge {
+    display: inline-block;
+    background: var(--white);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: var(--primary);
+    border: 1px solid #e0f2fe;
+    font-weight: 700;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.highlight {
+    color: var(--primary);
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--white);
+    padding: 15px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    box-shadow: 0 10px 20px rgba(0, 168, 232, 0.3);
+    transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    background: #008cc2;
+}
+
+/* 各セクションの共通設定 */
+.section {
+    padding: 100px 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.underline {
+    width: 60px;
+    height: 6px;
+    background: var(--primary);
+    margin: 15px auto;
+    border-radius: 3px;
+}
+
+/* 園の紹介 */
+.intro-grid {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.intro-text {
+    flex: 1;
+}
+
+.message-box {
+    background: #f0faff;
+    padding: 40px;
+    border-radius: 40px;
+    margin-top: 30px;
+    position: relative;
+}
+
+.intro-image {
+    flex: 1;
+}
+
+.intro-image img {
+    width: 100%;
+    border-radius: 60px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* こだわり（ポイント） */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    background: #f9f9f9;
+    padding: 40px;
+    border-radius: 40px;
+    text-align: center;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.feature-card:hover {
+    background: #eefbff;
+    transform: translateY(-10px);
+}
+
+.icon-box {
+    width: 80px;
+    height: 80px;
+    background: var(--white);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.icon-box.sky {
+    color: var(--primary);
+}
+
+.icon-box.orange {
+    color: var(--accent);
+}
+
+.icon-box.green {
+    color: var(--secondary);
+}
+
+/* 一日の流れ */
+.timeline {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    background: var(--white);
+    padding: 25px;
+    border-radius: 30px;
+    border: 1px solid #eefbff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.02);
+}
+
+.time {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary);
+    width: 100px;
+    border-right: 2px solid #eefbff;
+    margin-right: 30px;
+    padding-right: 20px;
+}
+
+.task h4 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+/* ギャラリー */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.gallery-item {
+    background: var(--white);
+    padding: 15px;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.gallery-item img {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.caption {
+    font-weight: 700;
+    text-align: center;
+}
+
+/* フッター */
+.footer {
+    background: #222;
+    color: var(--white);
+    padding: 80px 0 40px;
+    text-align: center;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.contact-info {
+    margin-bottom: 40px;
+}
+
+.copyright {
+    opacity: 0.5;
+    font-size: 0.8rem;
+    border-top: 1px solid #333;
+    padding-top: 30px;
+}
+
+/* スマホ用の設定（画面がせまい時） */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero .container {
+        flex-direction: column;
+    }
+
+    .intro-grid {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    /* スマホではメニューを隠す（後でJSで出すかも） */
+}
